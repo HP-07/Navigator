@@ -1,0 +1,30 @@
+.footer-logo {
+  font-size: 1.8rem;
+  color: #f3f4f6;
+  transition: color 0.3s ease;
+}
+
+.footer-logo:hover {
+  color: #60a5fa; /* Blue hover effect */
+}
+
+.text-light.text-decoration-none {
+  transition: color 0.3s ease;
+}
+
+.text-light.text-decoration-none:hover {
+  color: #60a5fa !important; /* Override Bootstrap styles */
+}
+
+.nav-link.active {
+  color: #1e3a8a !important; /* Darker blue for active link */
+  font-weight: bold;
+}
+
+.socials a {
+  font-size: 1.5rem;
+}
+
+.socials a:hover {
+  color: #60a5fa !important; /* Blue hover effect for social icons */
+}
